@@ -1,5 +1,7 @@
 ---
+layout: default
 title: WIRO 개인정보처리방침 / Privacy Policy
+prose: true
 ---
 
 # WIRO 개인정보처리방침

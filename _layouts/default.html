@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B0B1E">
+  <meta name="description" content="WIRO(위로): 갤럭시워치 같은 Wear OS 워치를 무선 터치패드처럼 써서 폰을 손대지 않고 넘기는 앱의 사용 안내와 개인정보처리방침">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <link rel="icon" type="image/png" href="{{ '/assets/icon-512.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/icon-512.png' | relative_url }}" width="40" height="40" alt="">
+        <span>WIRO</span>
+      </a>
+      <nav class="tabs" aria-label="주 메뉴">
+        <a href="{{ '/usage/' | relative_url }}"{% if page.url == '/usage/' %} class="active" aria-current="page"{% endif %}>사용 시나리오</a>
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>개인정보처리방침</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+{% if page.prose %}<article class="prose">
+{{ content }}
+</article>{% else %}
+{{ content }}
+{% endif %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>문의 <a href="mailto:wiro.help@gmail.com">wiro.help@gmail.com</a></p>
+      <p>WIRO는 개인정보를 수집하지 않습니다.</p>
+    </div>
+  </footer>
+</body>
+</html>
