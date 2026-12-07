@@ -1,3 +1,4 @@
+{% assign s = site.data.i18n[include.lang].fig %}
 <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
 <defs>
 <linearGradient id="g-brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3FF"/><stop offset="1" stop-color="#A24BFF"/></linearGradient>
@@ -21,9 +22,9 @@
 <g id="watch-full"><use href="#watch-crown"/><use href="#watch-frame"/></g>
 <!-- Watch UI: connection chip (top) and mouse button (bottom). Mode text is drawn per use. -->
 <g id="watch-ui">
-<rect x="36" y="38" width="48" height="13" rx="6.5" fill="#1B3B2B"/>
-<circle cx="44.5" cy="44.5" r="2.8" fill="#4CAF50"/>
-<text x="50" y="47.6" font-size="7.8" font-weight="700" fill="#D5F5D8">연결됨</text>
+<rect x="{{ s.chip_x }}" y="38" width="{{ s.chip_w }}" height="13" rx="6.5" fill="#1B3B2B"/>
+<circle cx="{{ s.chip_dot_x }}" cy="44.5" r="2.8" fill="#4CAF50"/>
+<text x="{{ s.chip_text_x }}" y="47.6" font-size="{{ s.chip_fs }}" font-weight="700" fill="#D5F5D8">{{ s.connected }}</text>
 <circle cx="60" cy="106" r="9" fill="#1E2050" stroke="#4A4C99" stroke-width="1"/>
 <rect x="56.2" y="100" width="7.6" height="12" rx="3.8" fill="none" stroke="#C8CBFF" stroke-width="1.1"/>
 <line x1="60" y1="100.4" x2="60" y2="104.6" stroke="#C8CBFF" stroke-width="1.1"/>
@@ -98,7 +99,7 @@
 <circle cx="25" cy="114" r="11" fill="#2A2C66"/>
 <path d="M25 120 C15 113 16 106 21 106 C23 106 25 108 25 109 C25 108 27 106 29 106 C34 106 35 113 25 120 Z" fill="#FF6B9A"/>
 <rect x="38" y="104" width="38" height="21" rx="10.5" fill="url(#g-brand)"/>
-<text x="52" y="118" font-size="8" font-weight="800" fill="#0B0B1E" text-anchor="middle">다음 화</text>
+<text x="{{ s.next_x }}" y="118" font-size="8" font-weight="800" fill="#0B0B1E" text-anchor="middle">{{ s.next_ep }}</text>
 </g>
 </defs>
 </svg>

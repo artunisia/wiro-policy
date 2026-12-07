@@ -1,24 +1,31 @@
-<!DOCTYPE html>
-<html lang="ko">
+{% assign lang = page.lang | default: 'ko' %}{% assign t = site.data.i18n[lang] %}{% assign other = 'en' %}{% if lang == 'en' %}{% assign other = 'ko' %}{% endif %}<!DOCTYPE html>
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0B0B1E">
-  <meta name="description" content="WIRO(위로): 갤럭시워치 같은 Wear OS 워치를 무선 터치패드처럼 써서 폰을 손대지 않고 넘기는 앱의 사용 안내와 개인정보처리방침">
+  <meta name="description" content="{{ t.description }}">
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <link rel="icon" type="image/png" href="{{ '/assets/icon-512.png' | relative_url }}">
+  <link rel="alternate" hreflang="ko" href="{{ site.data.i18n.paths[page.ref].ko | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ site.data.i18n.paths[page.ref].en | absolute_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 <body>
   <header class="site-header">
     <div class="wrap bar">
-      <a class="brand" href="{{ '/' | relative_url }}">
+      <a class="brand" href="{{ site.data.i18n.paths.privacy[lang] | relative_url }}">
         <img src="{{ '/assets/icon-512.png' | relative_url }}" width="40" height="40" alt="">
         <span>WIRO</span>
       </a>
-      <nav class="tabs" aria-label="주 메뉴">
-        <a href="{{ '/usage/' | relative_url }}"{% if page.url == '/usage/' %} class="active" aria-current="page"{% endif %}>사용 시나리오</a>
-        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>개인정보처리방침</a>
+      <nav class="tabs" aria-label="{{ t.nav_label }}">
+        <a href="{{ site.data.i18n.paths.usage[lang] | relative_url }}"{% if page.ref == 'usage' %} class="active" aria-current="page"{% endif %}>{{ t.nav_usage }}</a>
+        <a href="{{ site.data.i18n.paths.privacy[lang] | relative_url }}"{% if page.ref == 'privacy' %} class="active" aria-current="page"{% endif %}>{{ t.nav_privacy }}</a>
+      </nav>
+      <nav class="langs" aria-label="{{ t.lang_label }}">
+        <a lang="ko" hreflang="ko" href="{{ site.data.i18n.paths[page.ref].ko | relative_url }}"{% if lang == 'ko' %} class="active" aria-current="true"{% endif %}>한국어</a>
+        <span aria-hidden="true">|</span>
+        <a lang="en" hreflang="en" href="{{ site.data.i18n.paths[page.ref].en | relative_url }}"{% if lang == 'en' %} class="active" aria-current="true"{% endif %}>English</a>
       </nav>
     </div>
   </header>
@@ -33,8 +40,8 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>문의 <a href="mailto:wiro.help@gmail.com">wiro.help@gmail.com</a></p>
-      <p>WIRO는 개인정보를 수집하지 않습니다.</p>
+      <p>{{ t.contact }} <a href="mailto:wiro.help@gmail.com">wiro.help@gmail.com</a></p>
+      <p>{{ t.footer_note }}</p>
     </div>
   </footer>
 </body>

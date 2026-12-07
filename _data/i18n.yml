@@ -1,0 +1,106 @@
+# Strings shared by the layout and the SVG figure includes.
+# Page URLs (baseurl-relative) for each page `ref`, per language.
+paths:
+  privacy:
+    ko: /
+    en: /en/
+  usage:
+    ko: /usage/
+    en: /en/usage/
+
+ko:
+  description: "WIRO(위로): 갤럭시워치 같은 Wear OS 워치를 무선 터치패드처럼 써서 폰을 손대지 않고 넘기는 앱의 사용 안내와 개인정보처리방침"
+  nav_label: 주 메뉴
+  nav_usage: 사용 시나리오
+  nav_privacy: 개인정보처리방침
+  lang_label: 언어 선택
+  contact: 문의
+  footer_note: WIRO는 개인정보를 수집하지 않습니다.
+  fig:
+    connected: 연결됨
+    scroll: 스크롤
+    bluetooth: 블루투스
+    watch: 워치
+    phone: 폰
+    next_ep: 다음 화
+    next_x: 52
+    # watch connection chip geometry (watch-ui)
+    chip_x: 36
+    chip_w: 48
+    chip_dot_x: 44.5
+    chip_text_x: 50
+    chip_fs: 7.8
+    hero_title: 손목의 워치를 위로 쓸어 올리면, 거치대에 세워 둔 폰의 쇼츠가 다음 영상으로 넘어가는 그림
+    sc1_title: 워치 화면을 위로 쓸어 올리면 폰의 짧은 세로 영상이 다음 영상으로 넘어가는 그림
+    sc2_title: 워치 화면을 위아래로 드래그하면 폰의 웹툰이 따라 스크롤되고, 손을 떼면 관성으로 더 미끄러지는 그림
+    sc3_title: 워치의 회전 베젤이나 크라운을 돌리면 폰 화면이 조금씩 정확하게 움직이는 그림
+    sc4_title: 워치 화면을 좌우로 스와이프하면 폰의 페이지가 넘어가고, 이전은 폰의 뒤로가기로 실행할 수 있는 그림
+    sc5_title: 워치의 마우스 버튼을 눌러 마우스 모드를 켜고, 드래그로 폰 화면의 커서를 움직여 탭으로 버튼을 누르는 그림
+    st1_title: 폰과 워치에 같은 WIRO 앱을 설치하는 그림
+    st2_title: "접근성 서비스 사용 안내 창에서 '동의하고 설정으로 이동' 버튼을 누르는 그림"
+    st2_head: 접근성 서비스 사용 안내
+    st2_head_fs: 10.5
+    st2_agree: 동의하고 설정으로 이동
+    st2_agree_fs: 10.5
+    st2_finger_x: 160
+    st2_decline: 동의 안 함
+    st3_title: 접근성 설정의 설치된 앱 목록에서 WIRO 스위치를 켜는 그림
+    st3_head: 접근성 › 설치된 앱
+    st3_head_fs: 10
+    st3_other: 다른 앱
+    st4_title: "워치 화면 위쪽에 '연결됨'이 표시되고, 폰 앱에는 '워치 연결됨'이 표시되는 그림"
+    st4_status: 연결 상태
+    st4_watch: 워치 연결됨
+    st4_watch_fs: 8.4
+    st4_dot_x: 132
+    st4_watch_x: 140
+    st4_app: 폰의 WIRO 앱
+    wui_title: "워치 화면 구성: 위쪽 연결 상태 칩, 가운데 모드 글자, 아래쪽 마우스 버튼, 왼쪽 가장자리 닫기 영역을 번호로 표시한 그림"
+
+en:
+  description: "WIRO: use a Wear OS watch such as a Galaxy Watch as a wireless touchpad to scroll and swipe your phone hands-free. How to use the app, and its privacy policy."
+  nav_label: Main menu
+  nav_usage: How to use
+  nav_privacy: Privacy Policy
+  lang_label: Language
+  contact: Contact
+  footer_note: WIRO does not collect personal data.
+  fig:
+    connected: Connected
+    scroll: Scroll
+    bluetooth: Bluetooth
+    watch: Watch
+    phone: Phone
+    next_ep: Next
+    next_x: 57
+    chip_x: 33
+    chip_w: 54
+    chip_dot_x: 40.5
+    chip_text_x: 45.5
+    chip_fs: 6.9
+    hero_title: Swiping up on the watch on your wrist moves the short video on a phone standing on a stand to the next one
+    sc1_title: Swiping up on the watch screen moves the phone's short vertical video to the next one
+    sc2_title: Dragging up or down on the watch screen scrolls the phone's webtoon along with it, and it keeps gliding on momentum after you lift your finger
+    sc3_title: Rotating the watch's bezel or crown moves the phone screen in small, precise steps
+    sc4_title: Swiping the watch screen left or right turns the phone's page; going to the previous page can use the phone's Back action
+    sc5_title: Tapping the watch's mouse button turns on mouse mode, and dragging moves a cursor on the phone screen so a tap can press a button
+    st1_title: Installing the same WIRO app on the phone and the watch
+    st2_title: "Tapping the 'Agree and open settings' button in the accessibility service notice"
+    st2_head: Accessibility service notice
+    st2_head_fs: 9.4
+    st2_agree: Agree and open settings
+    st2_agree_fs: 9.2
+    st2_finger_x: 168
+    st2_decline: Don't agree
+    st3_title: Turning on the WIRO switch in the Installed apps list of the accessibility settings
+    st3_head: Accessibility › Installed apps
+    st3_head_fs: 8.6
+    st3_other: Other app
+    st4_title: "'Connected' shown at the top of the watch screen and 'Watch connected' shown in the phone app"
+    st4_status: Status
+    st4_watch: Watch connected
+    st4_watch_fs: 6.5
+    st4_dot_x: 130
+    st4_watch_x: 136
+    st4_app: WIRO on the phone
+    wui_title: "Watch screen layout: numbered callouts for the connection chip at the top, the mode label in the center, the mouse button at the bottom, and the close area along the left edge"

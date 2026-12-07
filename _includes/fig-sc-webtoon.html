@@ -1,9 +1,10 @@
+{% assign s = site.data.i18n[include.lang].fig %}
 <svg viewBox="0 0 360 220" role="img" aria-labelledby="t-sc2">
-<title id="t-sc2">워치 화면을 위아래로 드래그하면 폰의 웹툰이 따라 스크롤되고, 손을 떼면 관성으로 더 미끄러지는 그림</title>
+<title id="t-sc2">{{ s.sc2_title }}</title>
 <g transform="translate(18,36) scale(1.1)">
 <use href="#watch-full"/>
 <use href="#watch-ui"/>
-<text x="60" y="81" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">스크롤</text>
+<text x="60" y="81" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">{{ s.scroll }}</text>
 <path d="M84 100 L84 60" stroke="#22D3FF" stroke-width="3.2" stroke-linecap="round" fill="none" marker-end="url(#ah-cyan)"/>
 <use href="#finger" transform="translate(84,104) rotate(-14)"/>
 </g>
@@ -12,7 +13,7 @@
 <path d="M200 90 Q212 110 200 130" opacity=".75"/>
 <path d="M212 82 Q228 110 212 138"/>
 </g>
-<text x="205" y="160" text-anchor="middle" font-size="10" fill="#8F93D6">블루투스</text>
+<text x="205" y="160" text-anchor="middle" font-size="10" fill="#8F93D6">{{ s.bluetooth }}</text>
 <g transform="translate(250,22)">
 <use href="#phone-frame"/>
 <g clip-path="url(#clip-screen)"><use href="#scr-webtoon" transform="translate(0,-16)"/></g>
@@ -22,6 +23,6 @@
 <path d="M38 96 L45 88 L52 96" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1"/>
 <path d="M38 116 L45 108 L52 116" stroke="#22D3FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1"/>
 </g>
-<text x="84" y="214" text-anchor="middle" font-size="10" font-weight="700" fill="#AEB2F0">워치</text>
-<text x="295" y="214" text-anchor="middle" font-size="10" font-weight="700" fill="#AEB2F0">폰</text>
+<text x="84" y="214" text-anchor="middle" font-size="10" font-weight="700" fill="#AEB2F0">{{ s.watch }}</text>
+<text x="295" y="214" text-anchor="middle" font-size="10" font-weight="700" fill="#AEB2F0">{{ s.phone }}</text>
 </svg>

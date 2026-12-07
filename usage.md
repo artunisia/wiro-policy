@@ -1,10 +1,12 @@
 ---
 layout: default
 title: WIRO 사용 시나리오
+lang: ko
+ref: usage
 permalink: /usage/
 ---
 {::nomarkdown}
-{% include svg-defs.html %}
+{% include svg-defs.html lang=page.lang %}
 <section class="hero" id="overview">
 <p class="eyebrow">WRIST REMOTE OPERATION</p>
 <h1>손목으로 넘기는<br>쇼츠와 웹툰</h1>
@@ -15,7 +17,7 @@ permalink: /usage/
 <li>워치 + 폰 두 앱</li>
 </ul>
 <figure>
-{% include fig-hero.html %}
+{% include fig-hero.html lang=page.lang %}
 </figure>
 <p class="need"><strong>준비물</strong> Wear OS 워치(예: 갤럭시워치4 이상)와, 그 워치와 페어링된 안드로이드 폰. 폰과 워치 양쪽에 WIRO를 설치해야 해요.</p>
 </section>
@@ -26,14 +28,14 @@ permalink: /usage/
 <div class="grid two">
 <article class="card">
 <div class="fig">
-{% include fig-step1.html %}
+{% include fig-step1.html lang=page.lang %}
 </div>
 <h3><span class="step-no">1</span>폰과 워치에 WIRO 설치</h3>
 <p>같은 앱(WIRO)을 폰과 워치 양쪽에 설치해요. 워치는 폰과 미리 페어링되어 있어야 해요.</p>
 </article>
 <article class="card">
 <div class="fig">
-{% include fig-step2.html %}
+{% include fig-step2.html lang=page.lang %}
 </div>
 <h3><span class="step-no">2</span>폰에서 WIRO 실행</h3>
 <p>접근성 권한 안내 화면에서 <b>접근성 설정 열기</b>를 누르면, 먼저 이 서비스가 하는 일과 하지 않는 일이 나와요. 내용을 읽고 <b>동의하고 설정으로 이동</b>을 눌러요.</p>
@@ -41,7 +43,7 @@ permalink: /usage/
 </article>
 <article class="card">
 <div class="fig">
-{% include fig-step3.html %}
+{% include fig-step3.html lang=page.lang %}
 </div>
 <h3><span class="step-no">3</span>접근성에서 WIRO 켜기</h3>
 <p>접근성 설정의 ‘설치된 앱’(또는 ‘다운로드한 앱’) 목록에서 <b>WIRO</b>를 골라 스위치를 켜고, 안내 창에서 ‘허용’을 눌러요.</p>
@@ -49,7 +51,7 @@ permalink: /usage/
 </article>
 <article class="card">
 <div class="fig">
-{% include fig-step4.html %}
+{% include fig-step4.html lang=page.lang %}
 </div>
 <h3><span class="step-no">4</span>워치에서 WIRO 실행</h3>
 <p>워치 앱 목록에서 WIRO를 열어요. 화면 위쪽 표시가 <b>연결됨</b>이면 준비 끝! 폰의 WIRO 앱에는 ‘워치 연결됨’이 표시돼요.</p>
@@ -65,7 +67,7 @@ permalink: /usage/
 <h3>쇼츠 넘기기</h3>
 <p class="situ">폰을 거치대에 세워 두고 쇼츠를 볼 때</p>
 <div class="fig">
-{% include fig-sc-shorts.html %}
+{% include fig-sc-shorts.html lang=page.lang %}
 </div>
 <div class="row"><span class="tag">워치</span><p>화면을 위로 가볍게 쓸어 올려요.</p></div>
 <div class="row"><span class="tag phone">폰</span><p>다음 영상으로 넘어가요. 아래로 쓸어 내리면 이전 영상으로 돌아가요.</p></div>
@@ -74,7 +76,7 @@ permalink: /usage/
 <h3>웹툰 연속 스크롤과 관성</h3>
 <p class="situ">누워서, 식사하면서 웹툰을 볼 때</p>
 <div class="fig">
-{% include fig-sc-webtoon.html %}
+{% include fig-sc-webtoon.html lang=page.lang %}
 </div>
 <div class="row"><span class="tag">워치</span><p>화면을 위아래로 드래그해요.</p></div>
 <div class="row"><span class="tag phone">폰</span><p>드래그한 거리와 속도에 맞춰 폰 화면이 따라 스크롤돼요. 손을 떼면 앱 자체의 관성 스크롤이 이어져요.</p></div>
@@ -84,7 +86,7 @@ permalink: /usage/
 <h3>베젤로 미세 조정</h3>
 <p class="situ">읽던 컷에서 조금만 더 내리고 싶을 때</p>
 <div class="fig">
-{% include fig-sc-bezel.html %}
+{% include fig-sc-bezel.html lang=page.lang %}
 </div>
 <div class="row"><span class="tag">워치</span><p>회전 베젤이나 크라운을 돌려요.</p></div>
 <div class="row"><span class="tag phone">폰</span><p>화면이 조금씩 정확하게 움직여요.</p></div>
@@ -94,7 +96,7 @@ permalink: /usage/
 <h3>페이지형 화면 넘기기</h3>
 <p class="situ">한 페이지씩 가로로 넘기는 화면을 볼 때</p>
 <div class="fig">
-{% include fig-sc-page.html %}
+{% include fig-sc-page.html lang=page.lang %}
 </div>
 <div class="row"><span class="tag">워치</span><p>화면을 왼쪽·오른쪽으로 스와이프해요. 가운데 모드 글자를 길게 누르면 ‘페이지’ 모드가 되어, 위아래 스와이프로도 페이지가 넘어가요.</p></div>
 <div class="row"><span class="tag phone">폰</span><p>화면을 가로로 스와이프한 것처럼 페이지가 넘어가요.</p></div>
@@ -104,7 +106,7 @@ permalink: /usage/
 <h3>마우스 모드로 버튼 누르기</h3>
 <p class="situ">좋아요, 다음 화처럼 스와이프로는 누를 수 없는 버튼을 눌러야 할 때</p>
 <div class="fig">
-{% include fig-sc-mouse.html %}
+{% include fig-sc-mouse.html lang=page.lang %}
 </div>
 <div class="row"><span class="tag">워치</span><p>화면 아래쪽 마우스 버튼을 탭해 마우스 모드를 켜요. 드래그하면 커서가 움직이고, 탭은 클릭, 길게 누르면 길게 누르기예요.</p></div>
 <div class="row"><span class="tag phone">폰</span><p>폰 화면에 커서가 나타나 움직이고, 탭하면 그 자리를 눌러 줘요. 마우스 버튼을 다시 탭하면 꺼져요.</p></div>
@@ -127,7 +129,7 @@ permalink: /usage/
 <p class="sub">워치 화면 전체가 터치패드예요. 화면에는 몇 가지 표시만 있어요.</p>
 <div class="diagram">
 <div class="fig">
-{% include fig-watch-ui.html %}
+{% include fig-watch-ui.html lang=page.lang %}
 </div>
 <div>
 <ol class="legend">
